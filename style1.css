@@ -1,0 +1,120 @@
+table, th, td {
+  border:1px solid black;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+th {
+  background-color: burlywood;
+  padding: 20px;
+  text-align: center;
+  font-size: 25px;
+  color: black;
+}
+
+h1,h2 {
+    text-align: center;
+}
+
+
+h2 {
+    color: rgb(161, 39, 39); 
+    text-align: center;                
+    padding: 10px;                
+    border-radius: 5px;          
+    display: inline-block;        
+}
+
+h4 {
+    color: white;                 
+    background-color: #f39c12;    
+    padding: 10px;                
+    border-radius: 5px;          
+    display: inline-block;        
+}
+
+section {
+  display: -webkit-flex;
+  display: flex;
+}
+.visualization {
+    margin: 50px auto;         
+    max-width: 800px;          
+    text-align: center;         
+}
+.hover-title:hover {
+    background-color: #060606;
+    color: yellow;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.visualization img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    padding: 5px;
+    display: block;
+    margin: 0 auto;             
+}
+.caption {
+    margin-top: 15px;
+    font-size: 1em;
+    color: #555555;
+    text-align: left;           
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 5px;
+  border-bottom: 2px solid black;
+}
+
+article {
+  -webkit-flex: 3;
+  -ms-flex: 3;
+  flex: 3;
+  background-color: whitesmoke;
+  padding: 10px;
+}
+
+.Header {
+    text-align: center;
+    margin-top: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.Toggle {
+    padding:10px  10px;
+    text-align: center;
+    background:black; 
+    color:white; 
+    border:1px solid black; 
+    cursor:pointer; 
+    display: inline-block;
+    margin-bottom: 10px;
+
+}
+
+
+footer {
+  background-color: whitesmoke;
+  padding: 10px;
+  text-align: center;
+  color: black;
+}
+
+
+
+

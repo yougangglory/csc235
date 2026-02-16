@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link id="themeStylesheet" rel="stylesheet" href="style1.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    </head>
+
+    
+    
+    <body>
+        <div class="Header">
+    
+            <img src="https://seeklogo.com/images/S/smith-college-logo-335EF4E13D-seeklogo.com.png" width="400" height="250" alt="Smith Logo">
+            <li><button type="button" onclick="myFunction()">CREDITS</button> </li>
+            <h1 id="demo">WELCOME TO THIS DATA ANALYSIS !!!</h1>
+            <h2 class="hover-title">TITLE: Living wage and percent of families with incomes below the living wage</h2>
+            <h3><a href="https://data.chhs.ca.gov/dataset/living-wage" target="_blank">LINK TO THE SOURCE</a></h3>
+            <button type="button" onclick="myFunction2()">DATE</button>
+            <h4 id="demo2">The date of today is ... </h4>
+
+        </div>
+
+        <div class="Toggle" onclick="toggleTheme()">
+            Dark/Light Theme
+        </div>
+        <div>
+            <h2> OVERVIEW OF THE LIVING WAGE DATA SET</h2>
+            <p>This dataset comes from the Healthy Communities Data and Indicators Project and focuses on the living wage and the number of families earning below it in California. A living wage is the amount a worker must earn to cover basic needs like housing, food, transportation, child care, health care, and taxes. The data allows us to see how many families fall below this minimum standard of living, broken down by family type, region, and race/ethnicity. It also includes estimates of the living wage for different family structures, such as a single parent with two children or a married couple with two children. The dataset is important for public health because low income affects health outcomes. Families earning below the living wage may experience higher stress, worse housing conditions, limited access to health care, and poorer nutrition, which can impact health across the lifespan.
+                <ul>
+                    <b>Key Points to Know:</b> 
+                    <li>The dataset covers the year 2010 and is updated periodically.</li>
+                    <li>Income and living wage data were collected from multiple sources, including government surveys and cost-of-living studies.</li>
+                    <li>The dataset allows comparisons across family types, deciles, regions, and ethnic groups.</li>
+                    <li>This dataset is useful for exploring which families are most likely below the living wage.</li>
+                </ul>
+                <b>Here is a synopsis of the raw data:</b> <img src="dataSnippet.png" alt="table showing a few parts of the dataset- a snippet">
+            </p>
+        </div>
+
+        <div class="visualization">
+            <h4> <b> SUMMARY STATISTICS </b></h4>
+            <img src="Summary1.png" alt="table showing the mean, median, sd, min and max of variables">
+           <img src="Summary2.png" alt="tables summarizing the statistics of the categorical variables">
+        </div>
+        
+        <h2>Distribution / Frequency Visualizations For Each Variable</h2>
+        <div class="visualization">
+            <h4>Distribution of Family Living Below Wage - via a Boxplot</h4>
+            <img src="fam_lt_lw_boxplot.png" alt="Boxplot of families below living wage"><p class="caption">Observation: The variable that I chosed to analyse here is family below wage (fam_lt_lw_). Its distribution / frequency is represented by a box plot. This boxplot shows the distribution of families earning below the living wage. We see that most families are concentrated in the lower range, with a few extreme outliers.</p>
+        </div>
+
+        <div class="visualization">
+            <h4>Distribution of Living Wage - Via a Box plot</h4>
+            <img src="livingwage_boxplot.png" alt="Boxplot of living wage">
+            <p class="caption">Observation: Living wage is a quantitative variable and its distribution here is measured by a boxplot. To be specific,this boxplot shows the distribution of living wages across family types and regions. We notice that most living wages cluster around the median, with a few regions having very high or low wages.</p>
+        </div>
+
+        <div class="visualization">
+            <h4>Distribution of Family Types - via Bar plot</h4>
+            <img src="family_type_barplot.png" alt="Bar plot of family type">
+            <p class="caption"><b>Observation:</b>. Family Type is a categorical variable. The bar plot displays the counts of different family types. We see that married couples with 2 children and single mothers with 2 children are the most common types of family families. This helps identify which family structures are most frequent in the dataset.</p>
+        </div>
+
+        <div class="visualization">
+            <h4>Distribution of Race/Ethnicity - Pie Chart</h4>
+            <img src="race_eth_name_piechart_counts.png" alt="Pie chart of race/ethnicity">
+            <p class="caption"><b>Observation:</b> Race and Ethcniticy is this dataset is a categorical variable. The choice of the pie chart to represent distribution is mostly in an attempt to understand the global composition of the population stsudied. The pie chart provides a proportional view of family ethnicity. We observe from the data that the population is segmented very much equally aong different race and ethnicity groups.</p>
+        </div>
+
+        <div class="visualization">
+            <h4>Distribution of population by Region Name - Via Bar plot</h4>
+            <img src="region_name_barplot.png" alt="Bar plot of region name">
+            <p class="caption"><b>Observation:</b> Region Name is a categorical variable. The bar plot here shows the number of families in each region. We observe that some regions have significantly higher numbers of people, indicating where families are concentrated geographically.</p>
+        </div>
+
+        <div class="visualization">
+            <h4>Distribution of population by Family Type Decile - via bar plot</h4>
+            <img src="family_type_decile_barplot.png" alt="Bar plot of family type decile">
+            <p class="caption"><b>Observation:</b> Family Type Decile is an ordinal variable. In this data set, this is the only very explicit ordinal variable. In it important to note that families are divided into deciles based on economic standing. The data reveals to be spread quite evenly among the 10 deciles with the 1st decile dominating in count a little bit.</p>
+        </div>
+
+        <h2> RELATIONSHIP BETWEEN VARIABLES</h2>
+            
+        <div class="visualization">
+                <h4>Family Type Distribution by Region</h4>
+                <img src="grouped_family_by_region.png" alt="Grouped bar chart of family type by region">
+                <p class="caption"><b>Observation( Graph 1): </b>This graph represents the relationship between family types across regions. We were interested in understanding which types of families make up the population in the different regions highlighted in our dataset. Using grouped bar charts, we observe that certain family types are more dominant in almost all regions, notably married couples with two children and single mothers with two children. Additionally, the overall distribution and share of family types appear very similar from one region to another. This similarity may be because all regions fall within the state of California.</p>
+            </div>
+
+        <div class="visualization">
+            <h4>Living Wage by Family Type Decile</h4>
+            <img src="livingwage_vs_decile.png" alt="Scatterplot of living wage vs family type decile">
+            <p class="caption"><b> Observation(Graph 2):</b>Using a scatterplot, we determined the relationship between two variables: living wage and family type decile. The positive trend line indicates a positive correlation between the two variables. In other words, we interpret that families in higher deciles generally experience higher living wages than those in lower deciles. This pattern may suggest that economic advantages tend to increase as families move up the decile ranking.</p>
+        </div>
+
+
+        <div class="visualization">
+            <h4>Living Wage vs. Families Below Living Wage</h4>
+            <img src="livingwage_vs_fam_lt_lw.png" alt="Scatterplot of living wage versus families below living wage">
+            <p class="caption"> <b>Observation(Graph 3):</b> This graph illustrates the relationship between the living wage and the number of families earning below the living wage. We were interested in determining whether higher living wage levels are associated with more or fewer families falling below that threshold. Looking at the graph, the positive trend line suggests a positive relationship between the two variables. In other words, as the living wage increases in a particular region, the number of families below the living wage also tends to increase. This pattern may occur because regions with higher living costs require higher living wages, which may result in more families struggling to meet that standard. </p>
+        </div>
+
+
+        <section>
+
+            <article>
+                    
+                <table style="width:100%", id="myTable">
+                    <h2> DISCUSSION / HYPOTHESIS</h2>
+                    <tr id="row1">
+                        <th>HYPOTHESIS</th>
+                        <th>Description</th>
+                        <th>How EDA led to this hypothesis: Explanation</th>
+                        <th>SHOW/HIDE</th>
+                    </tr>
+                    <tr id="row2">
+                        <td>Hypothesis 1</td>
+                        <td> Certain family types are more dominant across regions, particularly married couples with two children and single mothers with two children </td>
+                        <td>In the grouped bar chart of family type by region <b>( See Graph 1 )</b>, the bars representing married couples with two children and single mothers with two children were noticeably taller than the bars for other family types in nearly every region. The difference in bar height was consistent and visually clear, indicating that these two family types make up a larger share of the population compared to other family structures. Because this pattern appeared across multiple regions, it suggested that family type distribution is not evenly balanced and that certain family types are more prevalent. The consistent difference in heights in the bars motivated the hypothesis that some family structures dominate across regions.</td>
+                        <td><button onclick="HideRow2('row2')">Hide</button></td>
+                    </tr>
+                    <tr id="row3">
+                        <td>Hypothesis 2</td>
+                        <td> Higher decile-families are more likely to make more amounts of living wages. </td>
+                        <td>In the scatterplot of living wage by family type decile <b>( See Graph 2 )</b>, the points showed an upward pattern as the decile in the X axis increased. Moreover, the trend line had a positive slope, indicating that living wage amounts in usd generally rose as the families moved from lower to higher deciles. Since deciles represent economic ranking (with higher deciles indicating better economic standing), this visual pattern suggests that higher-ranked families tend to experience higher living wage amounts. The consistent upward direction in the scatterplot motivated the hypothesis that there is a positive relationship between family type decile and living wage.</td>
+                        <td><button onclick="HideRow3('row3')">Hide</button></td>
+                    </tr>
+                    <tr id="row4">
+                        <td>Hypothesis 3</td>
+                        <td>Regions with higher living wages tend to have more families living below the living wage. </td>
+                        <td>From the scatterplot of living wage vs. number of families below the living wage<b>( See Graph 3)</b>, we observed a positive trend line as the trend line sloped upward. This suggested that as the living wage increases, the number of families falling below that threshold also increases. Another way of putting this is that areas with higher living wage requirements also tend to have more families who do not meet that threshold.My idea around this is that in higher cost-of-living areas, even though wages are higher, more families still struggle to meet the required living standard. The visible upward slope in the scatterplot motivated this hypothesis.</td>
+                        <td><button onclick="HideRow4('row4')">Hide</button></td>
+                    </tr>
+                </table>
+            </article>
+        </section>
+
+        <footer>
+            <p> <b> AUTHOR:</b> Glory Divine Yougang Tahon  CSC235</p>
+        </footer>
+
+        <script src="index.js"> </script>
+
+    </body>
+</html>
